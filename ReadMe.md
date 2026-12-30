@@ -15,7 +15,7 @@
 
 ## At a glance
 
-| 4 | 1,979 | 774 | 19 |
+| 4 | 1,980 | 775 | 19 |
 | :---: | :---: | :---: | :---: |
 | **merged pull requests** in [django-modern-rest](https://github.com/wemake-services/django-modern-rest) | **contributions** in the last year | **commits** in the last year | **public repositories** |
 
@@ -43,6 +43,7 @@ I contribute to **django-modern-rest**, a typed, async REST framework for Django
 | **[Support Ticket Triage Agent](https://github.com/chaitanyakelkar27/Support-Ticket-Resolution-Agent)** | Reads a support ticket for HackerRank, Claude or Visa. Answers only from the official help docs, or escalates to a human. Safety rules (fraud, account takeover, legal threats, prompt injection) run before any LLM call. Built in a 24-hour hackathon, then rebuilt. | Solo project. ~770 help articles, ~6,600 searchable chunks, 29 unit tests, built-in evaluation script for quality, safety and cost. | Python, scikit-learn (TF-IDF), Groq LLM API |
 | **[NOTARY](https://github.com/Chirag8405/Notary)** | A deterministic security layer that stops indirect prompt injection in AI agents. A small reference monitor checks every tool call against what the user actually asked for. | Team project. Much of the web app (Trust X-ray screen, approval dialog), the look-alike detector and the invariant checker. | TypeScript, Next.js, React, Tailwind CSS, Vitest, Playwright |
 | **[Bramble](https://github.com/WhyAsh5114/bramble)** ([site](https://get-bramble.whyash5114.com/)) | A decentralised alternative to Tailscale: private mesh networks for devices and automated workers, with WireGuard, ENS and NAT traversal. | Team hackathon project (ETHGlobal Mumbai 2026). 12 merged PRs: STUN-based NAT traversal, peer rediscovery, sponsored relay sessions, a local web UI, an MCP server, and routing ENS and payment calls over Tor. | Go, TypeScript, WireGuard, ENS |
+| **[PayBound](https://github.com/jaykerkar0405/PayBound)** | Capability-based payment isolation for autonomous AI agents. The agent never holds a signing key or sees the amount or destination, so even a prompt-injected agent cannot move money outside its pre-approved scope. | Team hackathon project. 9 merged PRs: Hedera testnet settlement, the on-chain audit trail, the capability issuing endpoint, settlement reconciliation, Ledger signing scripts, and the Chainlink CRE spend-policy check. | TypeScript, Hedera, x402, Chainlink CRE, Docker |
 | **[Pramaan](https://github.com/Chirag8405/Pramaan)** | Provenance and trust platform for craft products on Sepolia: artisan identity, AI authenticity check, on-chain product tracking and an escrow marketplace. | Team project. The product registration flow, the AI-check API route and the ProductNFT contract. Five smart contracts, 150+ Hardhat tests. | Solidity, Hardhat, Next.js, Anon Aadhaar |
 | **[Online Retail Data Analysis](https://github.com/chaitanyakelkar27/Online-Retail-Data-Analysis)** | Interactive Power BI dashboard for a retail business. | Solo project. | Power BI, Python |
 
