@@ -15,11 +15,11 @@
 
 ## At a glance
 
-| 4 | 1,980 | 775 | 19 |
+| 4 | 2,033 | 776 | 19 |
 | :---: | :---: | :---: | :---: |
 | **merged pull requests** in [django-modern-rest](https://github.com/wemake-services/django-modern-rest) | **contributions** in the last year | **commits** in the last year | **public repositories** |
 
-<sub>Numbers from my GitHub profile on 30 Dec 2026. Contributions and commits include work in private repositories.</sub>
+<sub>Numbers from my GitHub profile on 31 Dec 2026. Contributions and commits include work in private repositories.</sub>
 
 ---
 
